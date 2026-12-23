@@ -62,7 +62,7 @@
     "refund"
   ],
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.6.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "axios": "^1.22.0",
     "zod": "^3.24.2"
   },
